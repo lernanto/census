@@ -1,0 +1,1402 @@
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=GB2312">
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 9">
+<link rel=File-List href="./l0606a.files/filelist.xml">
+<style id="L0606a_12017_Styles">
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+.font512017
+	{color:windowtext;
+	font-size:9.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font612017
+	{color:windowtext;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font712017
+	{color:windowtext;
+	font-size:10.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font812017
+	{color:windowtext;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;}
+.font912017
+	{color:windowtext;
+	font-size:10.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;}
+.font1012017
+	{color:windowtext;
+	font-size:14.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:黑体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font1112017
+	{color:windowtext;
+	font-size:14.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;}
+.xl1512017
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:12.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	white-space:nowrap;}
+.xl2212017
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:12.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border-top:none;
+	border-right:none;
+	border-bottom:1.0pt solid windowtext;
+	border-left:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	white-space:nowrap;}
+.xl2312017
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	white-space:nowrap;}
+.xl2412017
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border-top:none;
+	border-right:none;
+	border-bottom:1.0pt solid windowtext;
+	border-left:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	white-space:nowrap;}
+.xl2512017
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-number-format:General;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	background:#00CCFF;
+	mso-pattern:auto none;
+	white-space:nowrap;}
+.xl2612017
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:楷体_GB2312, monospace;
+	mso-font-charset:134;
+	mso-number-format:General;
+	text-align:right;
+	vertical-align:middle;
+	border-top:none;
+	border-right:none;
+	border-bottom:1.0pt solid windowtext;
+	border-left:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	white-space:nowrap;}
+.xl2712017
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:10.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;
+	mso-number-format:0;
+	text-align:general;
+	vertical-align:bottom;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	white-space:nowrap;}
+.xl2812017
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-number-format:General;
+	text-align:center;
+	vertical-align:middle;
+	background:#CCFFCC;
+	mso-pattern:auto none;
+	white-space:nowrap;}
+.xl2912017
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:10.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-number-format:General;
+	text-align:center;
+	vertical-align:middle;
+	background:#CCFFCC;
+	mso-pattern:auto none;
+	white-space:nowrap;}
+.xl3012017
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-number-format:General;
+	text-align:center;
+	vertical-align:middle;
+	border-top:none;
+	border-right:none;
+	border-bottom:1.0pt solid windowtext;
+	border-left:none;
+	background:#CCFFCC;
+	mso-pattern:auto none;
+	white-space:nowrap;}
+.xl3112017
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-number-format:General;
+	text-align:center;
+	vertical-align:middle;
+	border-top:none;
+	border-right:.5pt solid windowtext;
+	border-bottom:none;
+	border-left:none;
+	background:#00CCFF;
+	mso-pattern:auto none;
+	white-space:nowrap;}
+.xl3212017
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-number-format:General;
+	text-align:center;
+	vertical-align:middle;
+	border-top:none;
+	border-right:.5pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;
+	background:#00CCFF;
+	mso-pattern:auto none;
+	white-space:nowrap;}
+.xl3312017
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-number-format:General;
+	text-align:center;
+	vertical-align:middle;
+	border-top:.5pt solid windowtext;
+	border-right:.5pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:none;
+	background:#00CCFF;
+	mso-pattern:auto none;
+	white-space:nowrap;}
+.xl3412017
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-number-format:General;
+	text-align:center;
+	vertical-align:middle;
+	border-top:.5pt solid windowtext;
+	border-right:none;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;
+	background:#00CCFF;
+	mso-pattern:auto none;
+	white-space:nowrap;}
+.xl3512017
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:10.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;
+	mso-number-format:Fixed;
+	text-align:general;
+	vertical-align:bottom;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	white-space:nowrap;}
+.xl3612017
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;
+	mso-number-format:Fixed;
+	text-align:general;
+	vertical-align:bottom;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	white-space:nowrap;}
+.xl3712017
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;
+	mso-number-format:Fixed;
+	text-align:general;
+	vertical-align:bottom;
+	border-top:none;
+	border-right:none;
+	border-bottom:1.0pt solid windowtext;
+	border-left:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	white-space:nowrap;}
+.xl3812017
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;
+	mso-number-format:0;
+	text-align:general;
+	vertical-align:bottom;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	white-space:nowrap;}
+.xl3912017
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;
+	mso-number-format:0;
+	text-align:general;
+	vertical-align:bottom;
+	border-top:none;
+	border-right:none;
+	border-bottom:1.0pt solid windowtext;
+	border-left:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	white-space:nowrap;}
+.xl4012017
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-number-format:General;
+	text-align:center;
+	vertical-align:middle;
+	border-top:none;
+	border-right:none;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;
+	background:#00CCFF;
+	mso-pattern:auto none;
+	white-space:nowrap;}
+.xl4112017
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:center;
+	vertical-align:middle;
+	border-top:none;
+	border-right:none;
+	border-bottom:.5pt solid windowtext;
+	border-left:none;
+	background:#00CCFF;
+	mso-pattern:auto none;
+	white-space:nowrap;}
+.xl4212017
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-number-format:General;
+	text-align:center;
+	vertical-align:middle;
+	background:#00CCFF;
+	mso-pattern:auto none;
+	white-space:nowrap;}
+.xl4312017
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-number-format:General;
+	text-align:center;
+	vertical-align:middle;
+	border-top:none;
+	border-right:.5pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:none;
+	background:#00CCFF;
+	mso-pattern:auto none;
+	white-space:nowrap;}
+.xl4412017
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:14.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:黑体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-number-format:General;
+	text-align:center;
+	vertical-align:middle;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	white-space:nowrap;}
+.xl4512017
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-number-format:General;
+	text-align:center;
+	vertical-align:middle;
+	border-top:1.0pt solid windowtext;
+	border-right:.5pt solid windowtext;
+	border-bottom:none;
+	border-left:.5pt solid windowtext;
+	background:#00CCFF;
+	mso-pattern:auto none;
+	white-space:nowrap;}
+.xl4612017
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-number-format:General;
+	text-align:center;
+	vertical-align:middle;
+	border-top:1.0pt solid windowtext;
+	border-right:none;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;
+	background:#00CCFF;
+	mso-pattern:auto none;
+	white-space:nowrap;}
+.xl4712017
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-number-format:General;
+	text-align:center;
+	vertical-align:middle;
+	border-top:1.0pt solid windowtext;
+	border-right:.5pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:none;
+	background:#00CCFF;
+	mso-pattern:auto none;
+	white-space:nowrap;}
+ruby
+	{ruby-align:left;}
+rt
+	{color:windowtext;
+	font-size:9.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-char-type:none;}
+-->
+</style>
+</head>
+
+<body>
+<!--[if !excel]>　　<![endif]-->
+<!--下列信息由 Microsoft Excel 的“发布为 Web 页”向导生成。-->
+<!--如果同一条目从 Excel 中重新发布，则所有位于 DIV tag 之间的信息均将得到替换。-->
+<!----------------------------->
+<!--“从 EXCEL 发布 Web 页”向导开始-->
+<!----------------------------->
+
+<div id="L0606a_12017" align=center x:publishsource="Excel">
+
+<table x:str border=0 cellpadding=0 cellspacing=0 width=929 style='border-collapse:
+ collapse;table-layout:fixed;width:701pt'>
+ <col width=155 style='mso-width-source:userset;mso-width-alt:4960;width:116pt'>
+ <col width=86 span=9 style='mso-width-source:userset;mso-width-alt:2752;
+ width:65pt'>
+ <tr height=34 style='mso-height-source:userset;height:25.5pt'>
+  <td colspan=9 height=34 class=xl4412017 width=843 style='height:25.5pt;
+  width:636pt'>表<font class=font1112017>6</font><font class=font1012017>—</font><font
+  class=font1112017>6a</font><font class=font1012017><span style="mso-spacerun:
+  yes">&nbsp;&nbsp;&nbsp; </span>全国育龄妇女分年龄、孩次的生育状况(城市)(1999.11.1-2000.10.31)</font></td>
+  <td class=xl1512017 width=86 style='width:65pt'></td>
+ </tr>
+ <tr height=19 style='height:14.25pt'>
+  <td height=19 class=xl1512017 style='height:14.25pt'></td>
+  <td class=xl1512017></td>
+  <td class=xl1512017></td>
+  <td class=xl1512017></td>
+  <td class=xl1512017></td>
+  <td class=xl1512017></td>
+  <td class=xl1512017></td>
+  <td class=xl1512017></td>
+  <td class=xl1512017 x:str="                      "><span style="mso-spacerun:
+  yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span
+  style='display:none'><span style="mso-spacerun:
+  yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></td>
+  <td class=xl1512017 x:str="                          "><span
+  style="mso-spacerun:
+  yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span
+  style='display:none'><span style="mso-spacerun:
+  yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2212017 style='height:15.0pt'>　</td>
+  <td class=xl2212017>　</td>
+  <td class=xl2212017>　</td>
+  <td class=xl2212017>　</td>
+  <td class=xl2212017>　</td>
+  <td class=xl2212017>　</td>
+  <td class=xl2212017>　</td>
+  <td class=xl2612017>　</td>
+  <td class=xl2212017>　</td>
+  <td class=xl2612017>单位:人，‰</td>
+ </tr>
+ <tr height=31 style='mso-height-source:userset;height:23.25pt'>
+  <td rowspan=2 height=62 class=xl4212017 style='border-right:.5pt solid black;
+  border-bottom:.5pt solid black;height:46.5pt'>年<font class=font812017><span
+  style="mso-spacerun: yes">&nbsp;&nbsp; </span></font><font class=font612017>龄</font><font
+  class=font812017><span style="mso-spacerun: yes">&nbsp;&nbsp; </span></font><font
+  class=font612017>别</font></td>
+  <td class=xl3112017 x:str=" 平均育龄 "><span style="mso-spacerun:
+  yes">&nbsp;</span>平均育龄 </td>
+  <td rowspan=2 class=xl4512017 style='border-bottom:.5pt solid black;
+  border-top:none'>出生人数</td>
+  <td rowspan=2 class=xl4512017 style='border-bottom:.5pt solid black;
+  border-top:none'>生育率</td>
+  <td colspan=2 class=xl4612017 style='border-right:.5pt solid black;
+  border-left:none'>一<font class=font812017><span style="mso-spacerun:
+  yes">&nbsp;&nbsp; </span></font><font class=font612017>孩</font></td>
+  <td colspan=2 class=xl4612017 style='border-right:.5pt solid black;
+  border-left:none'>二<font class=font812017><span style="mso-spacerun:
+  yes">&nbsp;&nbsp; </span></font><font class=font612017>孩</font></td>
+  <td colspan=2 class=xl4012017 style='border-left:none'>三孩及以上</td>
+ </tr>
+ <tr height=31 style='mso-height-source:userset;height:23.25pt'>
+  <td height=31 class=xl3212017 style='height:23.25pt;border-left:none'
+  x:str=" 妇女人数 "><span style="mso-spacerun: yes">&nbsp;</span>妇女人数 </td>
+  <td class=xl3312017 style='border-top:none'>出生人数</td>
+  <td class=xl2512017 style='border-top:none;border-left:none'>生育率</td>
+  <td class=xl3312017 style='border-top:none'>出生人数</td>
+  <td class=xl2512017 style='border-top:none;border-left:none'>生育率</td>
+  <td class=xl3312017 style='border-top:none'>出生人数</td>
+  <td class=xl3412017 style='border-top:none;border-left:none'>生育率</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>　</td>
+  <td class=xl2312017></td>
+  <td class=xl2312017></td>
+  <td class=xl2312017></td>
+  <td class=xl2312017></td>
+  <td class=xl2312017></td>
+  <td class=xl2312017></td>
+  <td class=xl2312017></td>
+  <td class=xl2312017></td>
+  <td class=xl2312017></td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2912017 style='height:15.0pt'>总<font class=font912017><span
+  style="mso-spacerun: yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></font><font
+  class=font712017>计</font></td>
+  <td class=xl2712017 align=right x:num>8681998</td>
+  <td class=xl2712017 align=right x:num="231760.5">231761</td>
+  <td class=xl3512017 align=right x:num>26.69</td>
+  <td class=xl2712017 align=right x:num>197010</td>
+  <td class=xl3512017 align=right x:num>22.69</td>
+  <td class=xl2712017 align=right x:num="30834.5">30835</td>
+  <td class=xl3512017 align=right x:num>3.55</td>
+  <td class=xl2712017 align=right x:num>3916</td>
+  <td class=xl3512017 align=right x:num="00.45">0.45</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>　</td>
+  <td class=xl3812017></td>
+  <td class=xl3812017></td>
+  <td class=xl3612017></td>
+  <td class=xl3812017></td>
+  <td class=xl3612017></td>
+  <td class=xl3812017></td>
+  <td class=xl3612017></td>
+  <td class=xl3812017></td>
+  <td class=xl3612017></td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2912017 style='height:15.0pt'>15-19岁</td>
+  <td class=xl2712017 align=right x:num>1312173</td>
+  <td class=xl2712017 align=right x:num>2169</td>
+  <td class=xl3512017 align=right x:num>1.65</td>
+  <td class=xl2712017 align=right x:num>2080</td>
+  <td class=xl3512017 align=right x:num>1.59</td>
+  <td class=xl2712017 align=right x:num="84.5">85</td>
+  <td class=xl3512017 align=right x:num="00.06">0.06</td>
+  <td class=xl2712017 align=right x:num="4.5">5</td>
+  <td class=xl3512017 x:str="          "><span style="mso-spacerun:
+  yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>15岁</td>
+  <td class=xl3812017 align=right x:num>202980</td>
+  <td class=xl3812017 align=right x:num="6.5">7</td>
+  <td class=xl3612017 align=right x:num="00.03">0.03</td>
+  <td class=xl3812017 align=right x:num="6.5">7</td>
+  <td class=xl3612017 align=right x:num="00.03">0.03</td>
+  <td class=xl3812017 x:str="          "><span style="mso-spacerun:
+  yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></td>
+  <td class=xl3612017 x:str="          "><span style="mso-spacerun:
+  yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></td>
+  <td class=xl3812017 x:str="          "><span style="mso-spacerun:
+  yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></td>
+  <td class=xl3612017 x:str="          "><span style="mso-spacerun:
+  yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>16岁</td>
+  <td class=xl3812017 align=right x:num>246332</td>
+  <td class=xl3812017 align=right x:num>34</td>
+  <td class=xl3612017 align=right x:num="00.14">0.14</td>
+  <td class=xl3812017 align=right x:num="33.5">34</td>
+  <td class=xl3612017 align=right x:num="00.14">0.14</td>
+  <td class=xl3812017 align=right x:num="0.5">1</td>
+  <td class=xl3612017 x:str="          "><span style="mso-spacerun:
+  yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></td>
+  <td class=xl3812017 x:str="          "><span style="mso-spacerun:
+  yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></td>
+  <td class=xl3612017 x:str="          "><span style="mso-spacerun:
+  yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>17岁</td>
+  <td class=xl3812017 align=right x:num>300298</td>
+  <td class=xl3812017 align=right x:num>167</td>
+  <td class=xl3612017 align=right x:num="00.56">0.56</td>
+  <td class=xl3812017 align=right x:num>163</td>
+  <td class=xl3612017 align=right x:num="00.54">0.54</td>
+  <td class=xl3812017 align=right x:num>4</td>
+  <td class=xl3612017 align=right x:num="00.01">0.01</td>
+  <td class=xl3812017 x:str="          "><span style="mso-spacerun:
+  yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></td>
+  <td class=xl3612017 x:str="          "><span style="mso-spacerun:
+  yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>18岁</td>
+  <td class=xl3812017 align=right x:num="302525.5">302526</td>
+  <td class=xl3812017 align=right x:num>488</td>
+  <td class=xl3612017 align=right x:num>1.61</td>
+  <td class=xl3812017 align=right x:num="468.5">469</td>
+  <td class=xl3612017 align=right x:num>1.55</td>
+  <td class=xl3812017 align=right x:num="18.5">19</td>
+  <td class=xl3612017 align=right x:num="00.06">0.06</td>
+  <td class=xl3812017 align=right x:num>1</td>
+  <td class=xl3612017 x:str="          "><span style="mso-spacerun:
+  yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>19岁</td>
+  <td class=xl3812017 align=right x:num="260037.5">260038</td>
+  <td class=xl3812017 align=right x:num="1473.5">1474</td>
+  <td class=xl3612017 align=right x:num>5.67</td>
+  <td class=xl3812017 align=right x:num="1408.5">1409</td>
+  <td class=xl3612017 align=right x:num>5.42</td>
+  <td class=xl3812017 align=right x:num="61.5">62</td>
+  <td class=xl3612017 align=right x:num="00.24">0.24</td>
+  <td class=xl3812017 align=right x:num="3.5">4</td>
+  <td class=xl3612017 align=right x:num="00.01">0.01</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>　</td>
+  <td class=xl3812017></td>
+  <td class=xl3812017></td>
+  <td class=xl3612017></td>
+  <td class=xl3812017></td>
+  <td class=xl3612017></td>
+  <td class=xl3812017></td>
+  <td class=xl3612017></td>
+  <td class=xl3812017></td>
+  <td class=xl3612017></td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2912017 style='height:15.0pt'>20-24岁</td>
+  <td class=xl2712017 align=right x:num="1213681.5">1213682</td>
+  <td class=xl2712017 align=right x:num>76456</td>
+  <td class=xl3512017 align=right x:num>63.00</td>
+  <td class=xl2712017 align=right x:num="73127.5">73128</td>
+  <td class=xl3512017 align=right x:num>60.25</td>
+  <td class=xl2712017 align=right x:num>3049</td>
+  <td class=xl3512017 align=right x:num>2.51</td>
+  <td class=xl2712017 align=right x:num="279.5">280</td>
+  <td class=xl3512017 align=right x:num="00.23">0.23</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>20岁</td>
+  <td class=xl3812017 align=right x:num>251177</td>
+  <td class=xl3812017 align=right x:num>4571</td>
+  <td class=xl3612017 align=right x:num>18.20</td>
+  <td class=xl3812017 align=right x:num="4417.5">4418</td>
+  <td class=xl3612017 align=right x:num>17.59</td>
+  <td class=xl3812017 align=right x:num>148</td>
+  <td class=xl3612017 align=right x:num="00.59">0.59</td>
+  <td class=xl3812017 align=right x:num="5.5">6</td>
+  <td class=xl3612017 align=right x:num="00.02">0.02</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>21岁</td>
+  <td class=xl3812017 align=right x:num="247522.5">247523</td>
+  <td class=xl3812017 align=right x:num>9262</td>
+  <td class=xl3612017 align=right x:num>37.42</td>
+  <td class=xl3812017 align=right x:num="8951.5">8952</td>
+  <td class=xl3612017 align=right x:num>36.16</td>
+  <td class=xl3812017 align=right x:num>295</td>
+  <td class=xl3612017 align=right x:num>1.19</td>
+  <td class=xl3812017 align=right x:num="15.5">16</td>
+  <td class=xl3612017 align=right x:num="00.06">0.06</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>22岁</td>
+  <td class=xl3812017 align=right x:num>230919</td>
+  <td class=xl3812017 align=right x:num>13562</td>
+  <td class=xl3612017 align=right x:num>58.73</td>
+  <td class=xl3812017 align=right x:num="13001.5">13002</td>
+  <td class=xl3612017 align=right x:num>56.30</td>
+  <td class=xl3812017 align=right x:num="521.5">522</td>
+  <td class=xl3612017 align=right x:num>2.26</td>
+  <td class=xl3812017 align=right x:num>39</td>
+  <td class=xl3612017 align=right x:num="00.17">0.17</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>23岁</td>
+  <td class=xl3812017 align=right x:num="234215.5">234216</td>
+  <td class=xl3812017 align=right x:num>20809</td>
+  <td class=xl3612017 align=right x:num>88.85</td>
+  <td class=xl3812017 align=right x:num="19885.5">19886</td>
+  <td class=xl3612017 align=right x:num>84.90</td>
+  <td class=xl3812017 align=right x:num>843</td>
+  <td class=xl3612017 align=right x:num>3.60</td>
+  <td class=xl3812017 align=right x:num="80.5">81</td>
+  <td class=xl3612017 align=right x:num="00.34">0.34</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>24岁</td>
+  <td class=xl3812017 align=right x:num="249847.5">249848</td>
+  <td class=xl3812017 align=right x:num>28252</td>
+  <td class=xl3612017 align=right x:num>113.08</td>
+  <td class=xl3812017 align=right x:num="26871.5">26872</td>
+  <td class=xl3612017 align=right x:num>107.55</td>
+  <td class=xl3812017 align=right x:num="1241.5">1242</td>
+  <td class=xl3612017 align=right x:num>4.97</td>
+  <td class=xl3812017 align=right x:num>139</td>
+  <td class=xl3612017 align=right x:num="00.56">0.56</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>　</td>
+  <td class=xl3812017></td>
+  <td class=xl3812017></td>
+  <td class=xl3612017></td>
+  <td class=xl3812017></td>
+  <td class=xl3612017></td>
+  <td class=xl3812017></td>
+  <td class=xl3612017></td>
+  <td class=xl3812017></td>
+  <td class=xl3612017></td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2912017 style='height:15.0pt'>25-29岁</td>
+  <td class=xl2712017 align=right x:num="1443123.5">1443124</td>
+  <td class=xl2712017 align=right x:num>116363</td>
+  <td class=xl3512017 align=right x:num>80.63</td>
+  <td class=xl2712017 align=right x:num="102478.5">102479</td>
+  <td class=xl3512017 align=right x:num>71.01</td>
+  <td class=xl2712017 align=right x:num>12415</td>
+  <td class=xl3512017 align=right x:num>8.60</td>
+  <td class=xl2712017 align=right x:num="1469.5">1470</td>
+  <td class=xl3512017 align=right x:num>1.02</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>25岁</td>
+  <td class=xl3812017 align=right x:num="262120.5">262121</td>
+  <td class=xl3812017 align=right x:num>30179</td>
+  <td class=xl3612017 align=right x:num>115.13</td>
+  <td class=xl3812017 align=right x:num="28271.5">28272</td>
+  <td class=xl3612017 align=right x:num>107.86</td>
+  <td class=xl3812017 align=right x:num>1709</td>
+  <td class=xl3612017 align=right x:num>6.52</td>
+  <td class=xl3812017 align=right x:num="198.5">199</td>
+  <td class=xl3612017 align=right x:num="00.76">0.76</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>26岁</td>
+  <td class=xl3812017 align=right x:num>278989</td>
+  <td class=xl3812017 align=right x:num>28646</td>
+  <td class=xl3612017 align=right x:num>102.68</td>
+  <td class=xl3812017 align=right x:num>26209</td>
+  <td class=xl3612017 align=right x:num>93.94</td>
+  <td class=xl3812017 align=right x:num="2175.5">2176</td>
+  <td class=xl3612017 align=right x:num>7.80</td>
+  <td class=xl3812017 align=right x:num="261.5">262</td>
+  <td class=xl3612017 align=right x:num="00.94">0.94</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>27岁</td>
+  <td class=xl3812017 align=right x:num="290715.5">290716</td>
+  <td class=xl3812017 align=right x:num>24451</td>
+  <td class=xl3612017 align=right x:num>84.11</td>
+  <td class=xl3812017 align=right x:num="21630.5">21631</td>
+  <td class=xl3612017 align=right x:num>74.40</td>
+  <td class=xl3812017 align=right x:num="2510.5">2511</td>
+  <td class=xl3612017 align=right x:num>8.64</td>
+  <td class=xl3812017 align=right x:num>310</td>
+  <td class=xl3612017 align=right x:num>1.07</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>28岁</td>
+  <td class=xl3812017 align=right x:num>298659</td>
+  <td class=xl3812017 align=right x:num>18964</td>
+  <td class=xl3612017 align=right x:num>63.50</td>
+  <td class=xl3812017 align=right x:num="15721.5">15722</td>
+  <td class=xl3612017 align=right x:num>52.64</td>
+  <td class=xl3812017 align=right x:num="2898.5">2899</td>
+  <td class=xl3612017 align=right x:num>9.71</td>
+  <td class=xl3812017 align=right x:num>344</td>
+  <td class=xl3612017 align=right x:num>1.15</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>29岁</td>
+  <td class=xl3812017 align=right x:num="312639.5">312640</td>
+  <td class=xl3812017 align=right x:num>14123</td>
+  <td class=xl3612017 align=right x:num>45.17</td>
+  <td class=xl3812017 align=right x:num>10646</td>
+  <td class=xl3612017 align=right x:num>34.05</td>
+  <td class=xl3812017 align=right x:num="3121.5">3122</td>
+  <td class=xl3612017 align=right x:num>9.98</td>
+  <td class=xl3812017 align=right x:num="355.5">356</td>
+  <td class=xl3612017 align=right x:num>1.14</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>　</td>
+  <td class=xl3812017></td>
+  <td class=xl3812017></td>
+  <td class=xl3612017></td>
+  <td class=xl3812017></td>
+  <td class=xl3612017></td>
+  <td class=xl3812017></td>
+  <td class=xl3612017></td>
+  <td class=xl3812017></td>
+  <td class=xl3612017></td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2912017 style='height:15.0pt'>30-34岁</td>
+  <td class=xl2712017 align=right x:num>1395578</td>
+  <td class=xl2712017 align=right x:num="29142.5">29143</td>
+  <td class=xl3512017 align=right x:num>20.88</td>
+  <td class=xl2712017 align=right x:num>15966</td>
+  <td class=xl3512017 align=right x:num>11.44</td>
+  <td class=xl2712017 align=right x:num>11793</td>
+  <td class=xl3512017 align=right x:num>8.45</td>
+  <td class=xl2712017 align=right x:num="1383.5">1384</td>
+  <td class=xl3512017 align=right x:num="00.99">0.99</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>30岁</td>
+  <td class=xl3812017 align=right x:num="307741.5">307742</td>
+  <td class=xl3812017 align=right x:num>10179</td>
+  <td class=xl3612017 align=right x:num>33.08</td>
+  <td class=xl3812017 align=right x:num>6681</td>
+  <td class=xl3612017 align=right x:num>21.71</td>
+  <td class=xl3812017 align=right x:num>3169</td>
+  <td class=xl3612017 align=right x:num>10.30</td>
+  <td class=xl3812017 align=right x:num>329</td>
+  <td class=xl3612017 align=right x:num>1.07</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>31岁</td>
+  <td class=xl3812017 align=right x:num="302468.5">302469</td>
+  <td class=xl3812017 align=right x:num="7687.5">7688</td>
+  <td class=xl3612017 align=right x:num>25.42</td>
+  <td class=xl3812017 align=right x:num="4143.5">4144</td>
+  <td class=xl3612017 align=right x:num>13.70</td>
+  <td class=xl3812017 align=right x:num="3226.5">3227</td>
+  <td class=xl3612017 align=right x:num>10.67</td>
+  <td class=xl3812017 align=right x:num="317.5">318</td>
+  <td class=xl3612017 align=right x:num>1.05</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>32岁</td>
+  <td class=xl3812017 align=right x:num>269654</td>
+  <td class=xl3812017 align=right x:num="5317.5">5318</td>
+  <td class=xl3612017 align=right x:num>19.72</td>
+  <td class=xl3812017 align=right x:num="2550.5">2551</td>
+  <td class=xl3612017 align=right x:num>9.46</td>
+  <td class=xl3812017 align=right x:num>2478</td>
+  <td class=xl3612017 align=right x:num>9.19</td>
+  <td class=xl3812017 align=right x:num>289</td>
+  <td class=xl3612017 align=right x:num>1.07</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>33岁</td>
+  <td class=xl3812017 align=right x:num="245939.5">245940</td>
+  <td class=xl3812017 align=right x:num="3326.5">3327</td>
+  <td class=xl3612017 align=right x:num>13.53</td>
+  <td class=xl3812017 align=right x:num>1468</td>
+  <td class=xl3612017 align=right x:num>5.97</td>
+  <td class=xl3812017 align=right x:num>1619</td>
+  <td class=xl3612017 align=right x:num>6.58</td>
+  <td class=xl3812017 align=right x:num="239.5">240</td>
+  <td class=xl3612017 align=right x:num="00.97">0.97</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>34岁</td>
+  <td class=xl3812017 align=right x:num="269774.5">269775</td>
+  <td class=xl3812017 align=right x:num>2632</td>
+  <td class=xl3612017 align=right x:num>9.76</td>
+  <td class=xl3812017 align=right x:num>1123</td>
+  <td class=xl3612017 align=right x:num>4.16</td>
+  <td class=xl3812017 align=right x:num="1300.5">1301</td>
+  <td class=xl3612017 align=right x:num>4.82</td>
+  <td class=xl3812017 align=right x:num="208.5">209</td>
+  <td class=xl3612017 align=right x:num="00.77">0.77</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>　</td>
+  <td class=xl3812017></td>
+  <td class=xl3812017></td>
+  <td class=xl3612017></td>
+  <td class=xl3812017></td>
+  <td class=xl3612017></td>
+  <td class=xl3812017></td>
+  <td class=xl3612017></td>
+  <td class=xl3812017></td>
+  <td class=xl3612017></td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2912017 style='height:15.0pt'>35-39岁</td>
+  <td class=xl2712017 align=right x:num="1276997.5">1276998</td>
+  <td class=xl2712017 align=right x:num>6017</td>
+  <td class=xl3512017 align=right x:num>4.71</td>
+  <td class=xl2712017 align=right x:num="2592.5">2593</td>
+  <td class=xl3512017 align=right x:num>2.03</td>
+  <td class=xl2712017 align=right x:num="2869.5">2870</td>
+  <td class=xl3512017 align=right x:num>2.25</td>
+  <td class=xl2712017 align=right x:num>555</td>
+  <td class=xl3512017 align=right x:num="00.43">0.43</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>35岁</td>
+  <td class=xl3812017 align=right x:num="283030.5">283031</td>
+  <td class=xl3812017 align=right x:num="2044.5">2045</td>
+  <td class=xl3612017 align=right x:num>7.22</td>
+  <td class=xl3812017 align=right x:num>883</td>
+  <td class=xl3612017 align=right x:num>3.12</td>
+  <td class=xl3812017 align=right x:num>982</td>
+  <td class=xl3612017 align=right x:num>3.47</td>
+  <td class=xl3812017 align=right x:num="179.5">180</td>
+  <td class=xl3612017 align=right x:num="00.63">0.63</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>36岁</td>
+  <td class=xl3812017 align=right x:num>322008</td>
+  <td class=xl3812017 align=right x:num="1683.5">1684</td>
+  <td class=xl3612017 align=right x:num>5.23</td>
+  <td class=xl3812017 align=right x:num="719.5">720</td>
+  <td class=xl3612017 align=right x:num>2.23</td>
+  <td class=xl3812017 align=right x:num="806.5">807</td>
+  <td class=xl3612017 align=right x:num>2.50</td>
+  <td class=xl3812017 align=right x:num="157.5">158</td>
+  <td class=xl3612017 align=right x:num="00.49">0.49</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>37岁</td>
+  <td class=xl3812017 align=right x:num>299549</td>
+  <td class=xl3812017 align=right x:num>1234</td>
+  <td class=xl3612017 align=right x:num>4.12</td>
+  <td class=xl3812017 align=right x:num="527.5">528</td>
+  <td class=xl3612017 align=right x:num>1.76</td>
+  <td class=xl3812017 align=right x:num>590</td>
+  <td class=xl3612017 align=right x:num>1.97</td>
+  <td class=xl3812017 align=right x:num="116.5">117</td>
+  <td class=xl3612017 align=right x:num="00.39">0.39</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>38岁</td>
+  <td class=xl3812017 align=right x:num>198205</td>
+  <td class=xl3812017 align=right x:num>637</td>
+  <td class=xl3612017 align=right x:num>3.21</td>
+  <td class=xl3812017 align=right x:num="279.5">280</td>
+  <td class=xl3612017 align=right x:num>1.41</td>
+  <td class=xl3812017 align=right x:num="296.5">297</td>
+  <td class=xl3612017 align=right x:num>1.50</td>
+  <td class=xl3812017 align=right x:num>61</td>
+  <td class=xl3612017 align=right x:num="00.31">0.31</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>39岁</td>
+  <td class=xl3812017 align=right x:num>174205</td>
+  <td class=xl3812017 align=right x:num>418</td>
+  <td class=xl3612017 align=right x:num>2.40</td>
+  <td class=xl3812017 align=right x:num>183</td>
+  <td class=xl3612017 align=right x:num>1.05</td>
+  <td class=xl3812017 align=right x:num="194.5">195</td>
+  <td class=xl3612017 align=right x:num>1.12</td>
+  <td class=xl3812017 align=right x:num="40.5">41</td>
+  <td class=xl3612017 align=right x:num="00.23">0.23</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>　</td>
+  <td class=xl3812017></td>
+  <td class=xl3812017></td>
+  <td class=xl3612017></td>
+  <td class=xl3812017></td>
+  <td class=xl3612017></td>
+  <td class=xl3812017></td>
+  <td class=xl3612017></td>
+  <td class=xl3812017></td>
+  <td class=xl3612017></td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2912017 style='height:15.0pt'>40-44岁</td>
+  <td class=xl2712017 align=right x:num="1064443.5">1064444</td>
+  <td class=xl2712017 align=right x:num>1154</td>
+  <td class=xl3512017 align=right x:num>1.08</td>
+  <td class=xl2712017 align=right x:num="550.5">551</td>
+  <td class=xl3512017 align=right x:num="00.52">0.52</td>
+  <td class=xl2712017 align=right x:num="464.5">465</td>
+  <td class=xl3512017 align=right x:num="00.44">0.44</td>
+  <td class=xl2712017 align=right x:num>139</td>
+  <td class=xl3512017 align=right x:num="00.13">0.13</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>40岁</td>
+  <td class=xl3812017 align=right x:num>187273</td>
+  <td class=xl3812017 align=right x:num="334.5">335</td>
+  <td class=xl3612017 align=right x:num>1.79</td>
+  <td class=xl3812017 align=right x:num>148</td>
+  <td class=xl3612017 align=right x:num="00.79">0.79</td>
+  <td class=xl3812017 align=right x:num="152.5">153</td>
+  <td class=xl3612017 align=right x:num="00.81">0.81</td>
+  <td class=xl3812017 align=right x:num>34</td>
+  <td class=xl3612017 align=right x:num="00.18">0.18</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>41岁</td>
+  <td class=xl3812017 align=right x:num>199780</td>
+  <td class=xl3812017 align=right x:num="256.5">257</td>
+  <td class=xl3612017 align=right x:num>1.28</td>
+  <td class=xl3812017 align=right x:num="125.5">126</td>
+  <td class=xl3612017 align=right x:num="00.63">0.63</td>
+  <td class=xl3812017 align=right x:num="100.5">101</td>
+  <td class=xl3612017 align=right x:num>0.50</td>
+  <td class=xl3812017 align=right x:num="30.5">31</td>
+  <td class=xl3612017 align=right x:num="00.15">0.15</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>42岁</td>
+  <td class=xl3812017 align=right x:num="231033.5">231034</td>
+  <td class=xl3812017 align=right x:num>247</td>
+  <td class=xl3612017 align=right x:num>1.07</td>
+  <td class=xl3812017 align=right x:num="119.5">120</td>
+  <td class=xl3612017 align=right x:num="00.52">0.52</td>
+  <td class=xl3812017 align=right x:num>96</td>
+  <td class=xl3612017 align=right x:num="00.42">0.42</td>
+  <td class=xl3812017 align=right x:num="31.5">32</td>
+  <td class=xl3612017 align=right x:num="00.14">0.14</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>43岁</td>
+  <td class=xl3812017 align=right x:num="227357.5">227358</td>
+  <td class=xl3812017 align=right x:num>182</td>
+  <td class=xl3612017 align=right x:num="00.8">0.80</td>
+  <td class=xl3812017 align=right x:num="87.5">88</td>
+  <td class=xl3612017 align=right x:num="00.38">0.38</td>
+  <td class=xl3812017 align=right x:num="71.5">72</td>
+  <td class=xl3612017 align=right x:num="00.31">0.31</td>
+  <td class=xl3812017 align=right x:num>23</td>
+  <td class=xl3612017 align=right x:num="00.1">0.10</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>44岁</td>
+  <td class=xl3812017 align=right x:num="218999.5">219000</td>
+  <td class=xl3812017 align=right x:num>134</td>
+  <td class=xl3612017 align=right x:num="00.61">0.61</td>
+  <td class=xl3812017 align=right x:num>70</td>
+  <td class=xl3612017 align=right x:num="00.32">0.32</td>
+  <td class=xl3812017 align=right x:num>44</td>
+  <td class=xl3612017 align=right x:num="00.2">0.20</td>
+  <td class=xl3812017 align=right x:num>20</td>
+  <td class=xl3612017 align=right x:num="00.09">0.09</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>　</td>
+  <td class=xl3812017></td>
+  <td class=xl3812017></td>
+  <td class=xl3612017></td>
+  <td class=xl3812017></td>
+  <td class=xl3612017></td>
+  <td class=xl3812017></td>
+  <td class=xl3612017></td>
+  <td class=xl3812017></td>
+  <td class=xl3612017></td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2912017 style='height:15.0pt'>45-49岁</td>
+  <td class=xl2712017 align=right x:num="976001.5">976002</td>
+  <td class=xl2712017 align=right x:num>459</td>
+  <td class=xl3512017 align=right x:num="00.47">0.47</td>
+  <td class=xl2712017 align=right x:num>215</td>
+  <td class=xl3512017 align=right x:num="00.22">0.22</td>
+  <td class=xl2712017 align=right x:num>159</td>
+  <td class=xl3512017 align=right x:num="00.16">0.16</td>
+  <td class=xl2712017 align=right x:num>85</td>
+  <td class=xl3512017 align=right x:num="00.09">0.09</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>45岁</td>
+  <td class=xl3812017 align=right x:num="223308.5">223309</td>
+  <td class=xl3812017 align=right x:num="126.5">127</td>
+  <td class=xl3612017 align=right x:num="00.57">0.57</td>
+  <td class=xl3812017 align=right x:num="63.5">64</td>
+  <td class=xl3612017 align=right x:num="00.28">0.28</td>
+  <td class=xl3812017 align=right x:num>41</td>
+  <td class=xl3612017 align=right x:num="00.18">0.18</td>
+  <td class=xl3812017 align=right x:num>22</td>
+  <td class=xl3612017 align=right x:num="00.1">0.10</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>46岁</td>
+  <td class=xl3812017 align=right x:num="210097.5">210098</td>
+  <td class=xl3812017 align=right x:num>107</td>
+  <td class=xl3612017 align=right x:num="00.51">0.51</td>
+  <td class=xl3812017 align=right x:num>52</td>
+  <td class=xl3612017 align=right x:num>0.25</td>
+  <td class=xl3812017 align=right x:num="38.5">39</td>
+  <td class=xl3612017 align=right x:num="00.18">0.18</td>
+  <td class=xl3812017 align=right x:num="16.5">17</td>
+  <td class=xl3612017 align=right x:num="00.08">0.08</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>47岁</td>
+  <td class=xl3812017 align=right x:num>195352</td>
+  <td class=xl3812017 align=right x:num="88.5">89</td>
+  <td class=xl3612017 align=right x:num="00.45">0.45</td>
+  <td class=xl3812017 align=right x:num="42.5">43</td>
+  <td class=xl3612017 align=right x:num="00.22">0.22</td>
+  <td class=xl3812017 align=right x:num="32.5">33</td>
+  <td class=xl3612017 align=right x:num="00.17">0.17</td>
+  <td class=xl3812017 align=right x:num="13.5">14</td>
+  <td class=xl3612017 align=right x:num="00.07">0.07</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>48岁</td>
+  <td class=xl3812017 align=right x:num>181186</td>
+  <td class=xl3812017 align=right x:num="78.5">79</td>
+  <td class=xl3612017 align=right x:num="00.43">0.43</td>
+  <td class=xl3812017 align=right x:num>34</td>
+  <td class=xl3612017 align=right x:num="00.19">0.19</td>
+  <td class=xl3812017 align=right x:num="27.5">28</td>
+  <td class=xl3612017 align=right x:num="00.15">0.15</td>
+  <td class=xl3812017 align=right x:num>17</td>
+  <td class=xl3612017 align=right x:num="00.09">0.09</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl2812017 style='height:15.0pt'>49岁</td>
+  <td class=xl3812017 align=right x:num="166057.5">166058</td>
+  <td class=xl3812017 align=right x:num="58.5">59</td>
+  <td class=xl3612017 align=right x:num="00.35">0.35</td>
+  <td class=xl3812017 align=right x:num>23</td>
+  <td class=xl3612017 align=right x:num="00.14">0.14</td>
+  <td class=xl3812017 align=right x:num="19.5">20</td>
+  <td class=xl3612017 align=right x:num="00.12">0.12</td>
+  <td class=xl3812017 align=right x:num>16</td>
+  <td class=xl3612017 align=right x:num="00.1">0.10</td>
+ </tr>
+ <tr height=21 style='height:15.75pt'>
+  <td height=21 class=xl3012017 style='height:15.75pt'>　</td>
+  <td class=xl3912017>　</td>
+  <td class=xl3912017>　</td>
+  <td class=xl3712017>　</td>
+  <td class=xl2412017>　</td>
+  <td class=xl3712017>　</td>
+  <td class=xl2412017>　</td>
+  <td class=xl3712017>　</td>
+  <td class=xl2412017>　</td>
+  <td class=xl3712017>　</td>
+ </tr>
+ <![if supportMisalignedColumns]>
+ <tr height=0 style='display:none'>
+  <td width=155 style='width:116pt'></td>
+  <td width=86 style='width:65pt'></td>
+  <td width=86 style='width:65pt'></td>
+  <td width=86 style='width:65pt'></td>
+  <td width=86 style='width:65pt'></td>
+  <td width=86 style='width:65pt'></td>
+  <td width=86 style='width:65pt'></td>
+  <td width=86 style='width:65pt'></td>
+  <td width=86 style='width:65pt'></td>
+  <td width=86 style='width:65pt'></td>
+ </tr>
+ <![endif]>
+</table>
+
+</div>
+
+
+<!----------------------------->
+<!--“从 EXCEL 发布 Web 页”向导结束-->
+<!----------------------------->
+</body>
+
+</html>
